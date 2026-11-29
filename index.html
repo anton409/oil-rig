@@ -1,0 +1,2230 @@
+<!DOCTYPE html>
+<html lang="en"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNjc3Nzk0ODkyNDM3NzU3MDQ5MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiI5MDkwNzU0MTYxNDhlNTI1YzNjMTRkNWU0OTgzMjA4MS1pbmRleC5odG1sLTQyNiJ9LCJleHAiOjE3OTU5NjUzNjEsImlhdCI6MTc5NTk2MTc2MSwiYWxnIjoiUlMyNTYifQ.VOQbCRb186M1txk9oPME7q04S-2EZmCj88Qc57Ebir6qcBRKWhyMa9tCf81OhqJMELNjTy77pJ5gmh11V2Bo9N6LfNv_HV4PhG7C3ckVkbecA5Ve7tCNBZObhPkBNyE4eRkBy17kDAyPjdSR3nDZ6O_73NW9DL4rps4l0ooRsq8XUOsyZJmafIGOqGXWNFPOcAGVCcw_ed6q_qSyR7xpeGyW-3Kmufy1-f-zNQIP4VyyrqE4Gl2nf7IMnTi3v4dCxNHcfBKJOG9F3pIxTIVUR3Bdez4wF5IoW4fZTQIbwWEA2rcovwM6-keZ1HWdBdZKJKswpeVt3Qj5NAsgoWxOiA","909075416148e525c3c14d5e49832081-index.html-426")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offshore Australia Savings &amp; Wealth Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif']
+          },
+          colors: {
+            obsidian: '#0d0f12',
+            surface: '#14171c',
+            surfaceElev: '#1a1e26',
+            badgeDark: '#1b1f27'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom range slider styling matching dark telemetry aesthetic */
+    input[type="range"].hub-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 9999px;
+      background: #252a34;
+      outline: none;
+      cursor: pointer;
+      touch-action: none;
+    }
+
+    input[type="range"].hub-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #f3f5f8;
+      border: 2px solid #0d0f12;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+
+    input[type="range"].hub-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.06);
+    }
+
+    input[type="range"].hub-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: #f3f5f8;
+      border: 2px solid #0d0f12;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+      cursor: pointer;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.bottom-5{bottom:1.25rem}.right-3{right:0.75rem}.right-5{right:1.25rem}.top-0{top:0px}.top-2\.5{top:0.625rem}.z-10{z-index:10}.z-30{z-index:30}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.mr-1{margin-right:0.25rem}.mr-1\.5{margin-right:0.375rem}.mt-0\.5{margin-top:0.125rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2\.5{height:0.625rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-72{height:18rem}.h-full{height:100%}.w-2\.5{width:0.625rem}.w-20{width:5rem}.w-24{width:6rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[195px\]{min-width:195px}.min-w-\[205px\]{min-width:205px}.min-w-\[84px\]{min-width:84px}.max-w-2xl{max-width:42rem}.max-w-6xl{max-width:72rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-white\/5 > :not([hidden]) ~ :not([hidden]){border-color:rgb(255 255 255 / 0.05)}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-\[4px\]{border-radius:4px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-sky-400\/25{border-color:rgb(56 189 248 / 0.25)}.border-sky-400\/35{border-color:rgb(56 189 248 / 0.35)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/15{border-color:rgb(255 255 255 / 0.15)}.bg-\[\#22c55e\]{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-\[\#7ab8ff\]{--tw-bg-opacity:1;background-color:rgb(122 184 255 / var(--tw-bg-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-badgeDark{--tw-bg-opacity:1;background-color:rgb(27 31 39 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-obsidian{--tw-bg-opacity:1;background-color:rgb(13 15 18 / var(--tw-bg-opacity, 1))}.bg-obsidian\/70{background-color:rgb(13 15 18 / 0.7)}.bg-obsidian\/90{background-color:rgb(13 15 18 / 0.9)}.bg-obsidian\/95{background-color:rgb(13 15 18 / 0.95)}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248 / var(--tw-bg-opacity, 1))}.bg-sky-400\/10{background-color:rgb(56 189 248 / 0.1)}.bg-surface{--tw-bg-opacity:1;background-color:rgb(20 23 28 / var(--tw-bg-opacity, 1))}.bg-surfaceElev{--tw-bg-opacity:1;background-color:rgb(26 30 38 / var(--tw-bg-opacity, 1))}.bg-transparent{background-color:transparent}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-surface{--tw-gradient-from:#14171c var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 23 28 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-surface{--tw-gradient-to:rgb(20 23 28 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #14171c var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-emerald-950\/25{--tw-gradient-to:rgb(2 44 34 / 0.25) var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-3{padding-bottom:0.75rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-sans{font-family:Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-amber-500{accent-color:#f59e0b}.accent-emerald-500{accent-color:#10b981}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-emerald-500\/15{--tw-shadow-color:rgb(16 185 129 / 0.15);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-emerald-500\/30 *::selection{background-color:rgb(16 185 129 / 0.3)}.selection\:text-emerald-200 *::selection{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.selection\:bg-emerald-500\/30::selection{background-color:rgb(16 185 129 / 0.3)}.selection\:text-emerald-200::selection{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.hover\:border-white\/25:hover{border-color:rgb(255 255 255 / 0.25)}.hover\:bg-emerald-400:hover{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.hover\:bg-sky-400\/20:hover{background-color:rgb(56 189 248 / 0.2)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:h-80{height:20rem}.sm\:flex-initial{flex:0 1 auto}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-3\.5{gap:0.875rem}.sm\:self-auto{align-self:auto}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-\[15px\]{font-size:15px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:text-\[26px\]{font-size:26px}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-between{justify-content:space-between}}</style></head>
+<body class="bg-obsidian text-slate-100 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 overflow-x-hidden">
+  <!-- Toast / Status Banner (replaces alert()) -->
+  <div id="statusBanner" role="status" aria-live="polite" class="hidden fixed bottom-5 right-5 z-50 max-w-sm rounded-2xl border border-emerald-500/30 bg-surfaceElev px-4 py-3 text-xs sm:text-sm text-slate-100 shadow-2xl">
+    <div class="flex items-center gap-2.5">
+      <span class="h-2.5 w-2.5 rounded-full bg-emerald-400 shrink-0"></span>
+      <span id="statusBannerText">Ready</span>
+    </div>
+  </div>
+
+  <!-- Top Header & Mode Switcher -->
+  <header class="sticky top-0 z-30 border-b border-white/10 bg-obsidian/90 backdrop-blur-md">
+    <div class="mx-auto max-w-6xl px-4 py-3.5 sm:px-6">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <!-- Brand & Role Context -->
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-base sm:text-xl font-bold tracking-tight text-white truncate">
+              Offshore Australia Savings &amp; Wealth Hub
+            </h1>
+            <span class="rounded-full border border-sky-400/25 bg-sky-400/10 px-2.5 py-0.5 text-[11px] font-semibold text-sky-300">
+              Perth • AUD (A$)
+            </span>
+          </div>
+          <p class="mt-0.5 text-xs text-slate-400 truncate">
+            Edge &amp; Remote Systems Engineer (ANZSCO 263111) • Subclass 482 / PR Planning
+          </p>
+        </div>
+
+        <!-- Mode Switcher + Download index.html -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div role="tablist" aria-label="Simulator Mode Switcher" class="inline-flex flex-1 sm:flex-initial rounded-xl border border-white/10 bg-surface p-1">
+            <button id="tabDarkSim" type="button" role="tab" aria-selected="true" class="flex-1 sm:flex-initial rounded-lg px-3 py-2 text-xs sm:text-sm font-semibold transition-all bg-surfaceElev text-white shadow-sm cursor-pointer">
+              Dark Simulator (Screenshot Style)
+            </button>
+            <button id="tabFullTax" type="button" role="tab" aria-selected="false" class="flex-1 sm:flex-initial rounded-lg px-3 py-2 text-xs sm:text-sm font-medium text-slate-400 hover:text-white transition-all cursor-pointer">
+              Full Tax &amp; Super Calculator
+            </button>
+          </div>
+
+          <button id="btnDownloadHtml" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 px-3.5 py-2 text-xs sm:text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/15 transition-colors cursor-pointer">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"></path>
+            </svg>
+            <span>Download index.html</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-6 sm:px-6 space-y-8">
+    <!-- ======================================================================
+         MODE 1: DARK SIMULATOR (SCREENSHOT STYLE)
+         ====================================================================== -->
+    <section id="viewDarkSim" aria-label="Dark Simulator View" class="mx-auto max-w-2xl space-y-5">
+      <!-- Top 3 KPI Readouts -->
+      <div class="grid grid-cols-3 gap-2.5 sm:gap-3.5">
+        <div class="rounded-2xl border border-white/10 bg-surface px-2.5 py-4 sm:px-4 sm:py-5 text-center min-w-0">
+          <div id="dsKpiSurplus" class="text-lg sm:text-2xl md:text-[26px] font-bold tracking-tight text-white tabular-nums truncate">A$5,870</div>
+          <div class="mt-1.5 text-[11px] sm:text-xs leading-snug text-slate-400">
+            Year 1 Monthly Surplus
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-surface px-2.5 py-4 sm:px-4 sm:py-5 text-center min-w-0">
+          <div id="dsKpiCash" class="text-lg sm:text-2xl md:text-[26px] font-bold tracking-tight text-white tabular-nums truncate">A$422,558</div>
+          <div class="mt-1.5 text-[11px] sm:text-xs leading-snug text-slate-400">
+            Cumulative Cash Saved
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-surface px-2.5 py-4 sm:px-4 sm:py-5 text-center min-w-0">
+          <div id="dsKpiInvested" class="text-lg sm:text-2xl md:text-[26px] font-bold tracking-tight text-emerald-400 tabular-nums truncate">A$474,854</div>
+          <div class="mt-1.5 text-[11px] sm:text-xs leading-snug text-slate-400">
+            Projected Invested Value
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Cumulative Savings Chart Card -->
+      <div class="rounded-2xl border border-white/10 bg-surface p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-base sm:text-lg font-semibold tracking-tight text-white">
+            Cumulative Savings (A$)
+          </h2>
+          <div class="inline-flex items-center gap-1 rounded-xl border border-white/10 bg-obsidian p-1">
+            <button type="button" data-ds-years="3" class="ds-preset rounded-lg px-2.5 py-1 text-xs font-semibold text-slate-400 hover:text-white cursor-pointer">
+              3Y
+            </button>
+            <button type="button" data-ds-years="5" class="ds-preset rounded-lg px-2.5 py-1 text-xs font-semibold bg-surfaceElev text-white cursor-pointer">
+              5Y
+            </button>
+            <button type="button" data-ds-years="10" class="ds-preset rounded-lg px-2.5 py-1 text-xs font-semibold text-slate-400 hover:text-white cursor-pointer">
+              10Y
+            </button>
+          </div>
+        </div>
+
+        <div id="dsChartWrap" class="relative h-72 sm:h-80 w-full select-none">
+          <canvas id="dsCanvas" class="block h-full w-full" width="786" height="864"></canvas>
+          <div id="dsTooltip" class="pointer-events-none absolute top-2.5 right-3 z-10 hidden min-w-[195px] rounded-xl border border-white/15 bg-obsidian/95 px-3 py-2.5 text-xs shadow-2xl tabular-nums"></div>
+        </div>
+
+        <!-- Legend matching screenshot style -->
+        <div class="flex flex-col items-center gap-2 pt-1">
+          <div class="flex items-center gap-2.5 text-sm text-slate-200">
+            <span class="h-3.5 w-3.5 rounded-[4px] bg-[#7ab8ff] shrink-0"></span>
+            <span>Invested Portfolio Value</span>
+          </div>
+          <div class="flex items-center gap-2.5 text-sm text-slate-200">
+            <span class="h-3.5 w-3.5 rounded-[4px] bg-[#22c55e] shrink-0"></span>
+            <span>Cumulative Cash Saved (0% Return)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Assumptions Sliders Panel -->
+      <div class="rounded-2xl border border-white/10 bg-surface p-4 sm:p-6 space-y-5">
+        <h2 class="text-lg sm:text-xl font-semibold tracking-tight text-white">
+          Adjust your Perth assumptions
+        </h2>
+
+        <!-- Years Slider -->
+        <div class="space-y-2.5">
+          <label for="dsSliderYears" class="block text-sm sm:text-[15px] text-slate-200">
+            Time horizon (Years)
+          </label>
+          <div class="flex items-center gap-3.5">
+            <input id="dsSliderYears" type="range" min="1" max="15" step="1" value="5" class="hub-slider flex-1" style="background: linear-gradient(to right, rgb(122, 184, 255) 0%, rgb(122, 184, 255) 28.5714%, rgb(37, 42, 52) 28.5714%, rgb(37, 42, 52) 100%);">
+            <span id="dsBadgeYears" class="min-w-[84px] rounded-xl border border-white/10 bg-badgeDark px-3 py-1.5 text-center text-sm font-semibold text-white tabular-nums">5 yrs</span>
+          </div>
+        </div>
+
+        <!-- Year 1 Monthly Net Pay -->
+        <div class="space-y-2.5">
+          <label for="dsSliderNetPay" class="block text-sm sm:text-[15px] text-slate-200">
+            Year 1 monthly net pay (A$)
+          </label>
+          <div class="flex items-center gap-3.5">
+            <input id="dsSliderNetPay" type="range" min="5000" max="18000" step="50" value="9203" class="hub-slider flex-1" style="background: linear-gradient(to right, rgb(122, 184, 255) 0%, rgb(122, 184, 255) 32.3077%, rgb(37, 42, 52) 32.3077%, rgb(37, 42, 52) 100%);">
+            <span id="dsBadgeNetPay" class="min-w-[84px] rounded-xl border border-white/10 bg-badgeDark px-3 py-1.5 text-center text-sm font-semibold text-white tabular-nums">A$9,203</span>
+          </div>
+        </div>
+
+        <!-- Annual Net Pay Growth (%) -->
+        <div class="space-y-2.5">
+          <label for="dsSliderGrowth" class="block text-sm sm:text-[15px] text-slate-200">
+            Annual net pay growth (%)
+          </label>
+          <div class="flex items-center gap-3.5">
+            <input id="dsSliderGrowth" type="range" min="0" max="15" step="0.5" value="6" class="hub-slider flex-1" style="background: linear-gradient(to right, rgb(122, 184, 255) 0%, rgb(122, 184, 255) 40%, rgb(37, 42, 52) 40%, rgb(37, 42, 52) 100%);">
+            <span id="dsBadgeGrowth" class="min-w-[84px] rounded-xl border border-white/10 bg-badgeDark px-3 py-1.5 text-center text-sm font-semibold text-white tabular-nums">6.0%</span>
+          </div>
+        </div>
+
+        <!-- Monthly Living Costs -->
+        <div class="space-y-2.5">
+          <label for="dsSliderExpenses" class="block text-sm sm:text-[15px] text-slate-200">
+            Monthly living costs (A$)
+          </label>
+          <div class="flex items-center gap-3.5">
+            <input id="dsSliderExpenses" type="range" min="1500" max="8500" step="50" value="3333" class="hub-slider flex-1" style="background: linear-gradient(to right, rgb(122, 184, 255) 0%, rgb(122, 184, 255) 26.4286%, rgb(37, 42, 52) 26.4286%, rgb(37, 42, 52) 100%);">
+            <span id="dsBadgeExpenses" class="min-w-[84px] rounded-xl border border-white/10 bg-badgeDark px-3 py-1.5 text-center text-sm font-semibold text-white tabular-nums">A$3,333</span>
+          </div>
+        </div>
+
+        <!-- Annual Investment Return (%) -->
+        <div class="space-y-2.5">
+          <label for="dsSliderReturn" class="block text-sm sm:text-[15px] text-slate-200">
+            Annual investment return (%)
+          </label>
+          <div class="flex items-center gap-3.5">
+            <input id="dsSliderReturn" type="range" min="0" max="15" step="0.5" value="5" class="hub-slider flex-1" style="background: linear-gradient(to right, rgb(122, 184, 255) 0%, rgb(122, 184, 255) 33.3333%, rgb(37, 42, 52) 33.3333%, rgb(37, 42, 52) 100%);">
+            <span id="dsBadgeReturn" class="min-w-[84px] rounded-xl border border-white/10 bg-badgeDark px-3 py-1.5 text-center text-sm font-semibold text-white tabular-nums">5.0%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MODE 2: FULL TAX & SUPER CALCULATOR (2026-27 ATO + SUPER + MILESTONE)
+         ====================================================================== -->
+    <section id="viewFullTax" aria-label="Full Tax and Super Calculator View" class="hidden space-y-6">
+      <!-- Top 4 KPI Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="rounded-2xl border border-white/10 bg-surface p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            Year <span data-ft-year-label="">5</span> Liquid Cash
+          </div>
+          <div id="ftKpiCash" class="mt-2 text-2xl sm:text-3xl font-bold text-emerald-400 tabular-nums">
+            A$475,962
+          </div>
+          <p id="ftKpiCashSub" class="mt-1.5 text-xs text-slate-400 tabular-nums">
+            Principal: A$413,150 • Gains: +A$62,812
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-surface p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            Year <span data-ft-year-label="">5</span> Superannuation
+          </div>
+          <div id="ftKpiSuper" class="mt-2 text-2xl sm:text-3xl font-bold text-sky-400 tabular-nums">
+            A$124,530
+          </div>
+          <p id="ftKpiSuperSub" class="mt-1.5 text-xs text-slate-400 tabular-nums">
+            12.0% SG @ 7.0% p.a.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-surface via-surface to-emerald-950/25 p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-emerald-300">
+            Combined Total Wealth
+          </div>
+          <div id="ftKpiTotal" class="mt-2 text-2xl sm:text-3xl font-bold text-white tabular-nums">
+            A$600,492
+          </div>
+          <p class="mt-1.5 text-xs text-slate-300 tabular-nums">
+            Liquid Cash + Superannuation
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-white/10 bg-surface p-5">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            Year 1 Net Take-Home
+          </div>
+          <div id="ftKpiYear1Net" class="mt-2 text-2xl sm:text-3xl font-bold text-amber-400 tabular-nums">
+            A$110,430
+          </div>
+          <p id="ftKpiYear1TaxSub" class="mt-1.5 text-xs text-slate-400 tabular-nums">
+            Tax + Medicare: -A$39,570
+          </p>
+        </div>
+      </div>
+
+      <!-- Target Milestone Tracker Banner -->
+      <div class="rounded-2xl border border-white/10 bg-surface p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <h2 class="text-sm sm:text-base font-semibold text-white">
+              Target Milestone: <span id="ftGoalDisplay" class="text-emerald-400 tabular-nums">A$650,000</span>
+            </h2>
+            <span id="ftGoalBadge" class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-xs font-medium text-emerald-300">
+              Tracking Cash + Super
+            </span>
+          </div>
+          <p id="ftGoalStatusText" class="text-xs sm:text-sm text-slate-300">
+            Calculating milestone timeline...
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+          <label class="flex items-center rounded-xl border border-white/15 bg-obsidian px-3 py-2 text-xs text-slate-300">
+            <span class="mr-1.5 text-slate-400">Goal A$</span>
+            <input id="ftGoalInput" type="number" step="10000" min="50000" max="5000000" value="650000" class="w-24 bg-transparent text-right font-semibold text-white focus:outline-none tabular-nums">
+          </label>
+          <button id="ftToggleGoalMode" type="button" class="rounded-xl border border-sky-400/35 bg-sky-400/10 px-3 py-2 text-xs font-semibold text-sky-300 hover:bg-sky-400/20 transition-colors cursor-pointer">
+            Include Super: ON
+          </button>
+        </div>
+      </div>
+
+      <!-- Left Inputs + Right Chart/ATO Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Controls Column -->
+        <div class="lg:col-span-5 space-y-5">
+          <!-- Gross Salary & Time Horizon -->
+          <div class="rounded-2xl border border-white/10 bg-surface p-5 space-y-4">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <h3 class="text-sm font-semibold text-white">1. Gross Salary &amp; Horizon (1–15 Yrs)</h3>
+              <span id="ftVisaStreamTag" class="rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-300">
+                482 Specialist Eligible
+              </span>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-xs">
+                <label for="ftSliderYears" class="text-slate-300 font-medium">Time Horizon (Years)</label>
+                <span id="ftBadgeYears" class="font-bold text-emerald-400 tabular-nums">5 yrs</span>
+              </div>
+              <input id="ftSliderYears" type="range" min="1" max="15" step="1" value="5" class="hub-slider w-full">
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="flex justify-between items-center text-xs">
+                <label for="ftSliderGross" class="text-slate-300 font-medium">Starting Gross Salary (A$150k–$190k+)</label>
+                <div class="flex items-center rounded-lg border border-white/15 bg-obsidian px-2 py-1">
+                  <span class="text-slate-400 mr-1">A$</span>
+                  <input id="ftInputGross" type="number" step="5000" min="80000" max="400000" value="150000" class="w-20 bg-transparent text-right font-bold text-emerald-400 focus:outline-none tabular-nums">
+                </div>
+              </div>
+              <input id="ftSliderGross" type="range" min="145000" max="250000" step="2500" value="150000" class="hub-slider w-full">
+              <div class="flex justify-between text-[11px] text-slate-500">
+                <span>A$145k</span>
+                <span>A$150k</span>
+                <span>A$190k</span>
+                <span>A$250k</span>
+              </div>
+            </div>
+
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-xs">
+                <label for="ftSliderRaise" class="text-slate-300 font-medium">Annual Gross Raise (%)</label>
+                <span id="ftBadgeRaise" class="font-bold text-white tabular-nums">6.0%</span>
+              </div>
+              <input id="ftSliderRaise" type="range" min="0" max="15" step="0.5" value="6" class="hub-slider w-full">
+            </div>
+          </div>
+
+          <!-- Expenses Presets & Categories -->
+          <div class="rounded-2xl border border-white/10 bg-surface p-5 space-y-4">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <div>
+                <h3 class="text-sm font-semibold text-white">2. Perth Living Expenses</h3>
+                <p class="text-[11px] text-slate-400">Offshore hitches cover meals &amp; room 50% of year</p>
+              </div>
+              <span id="ftMonthlySpendTotal" class="text-sm font-bold text-amber-400 tabular-nums">A$3,333/mo</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5">
+              <button type="button" data-ft-preset="lean" class="ft-preset rounded-xl border border-amber-500/40 bg-amber-500/15 p-2 text-left cursor-pointer">
+                <div class="text-xs font-bold text-amber-300 tabular-nums">A$3,333</div>
+                <div class="text-[11px] text-slate-200 truncate">Shared / Lean</div>
+              </button>
+              <button type="button" data-ft-preset="solo" class="ft-preset rounded-xl border border-white/10 bg-obsidian p-2 text-left hover:border-white/25 cursor-pointer">
+                <div class="text-xs font-bold text-slate-200 tabular-nums">A$4,100</div>
+                <div class="text-[11px] text-slate-400 truncate">Solo 1-Bed</div>
+              </button>
+              <button type="button" data-ft-preset="comfort" class="ft-preset rounded-xl border border-white/10 bg-obsidian p-2 text-left hover:border-white/25 cursor-pointer">
+                <div class="text-xs font-bold text-slate-200 tabular-nums">A$5,400</div>
+                <div class="text-[11px] text-slate-400 truncate">High Comfort</div>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs">
+              <label class="rounded-xl border border-white/10 bg-obsidian p-2.5 space-y-1">
+                <span class="block text-slate-400">Housing (A$)</span>
+                <input id="ftExpHousing" type="number" step="50" min="0" value="1500" class="w-full bg-transparent font-semibold text-white focus:outline-none tabular-nums">
+              </label>
+              <label class="rounded-xl border border-white/10 bg-obsidian p-2.5 space-y-1">
+                <span class="block text-slate-400">Food (A$)</span>
+                <input id="ftExpFood" type="number" step="50" min="0" value="700" class="w-full bg-transparent font-semibold text-white focus:outline-none tabular-nums">
+              </label>
+              <label class="rounded-xl border border-white/10 bg-obsidian p-2.5 space-y-1">
+                <span class="block text-slate-400">Transport (A$)</span>
+                <input id="ftExpTransport" type="number" step="25" min="0" value="333" class="w-full bg-transparent font-semibold text-white focus:outline-none tabular-nums">
+              </label>
+              <label class="rounded-xl border border-white/10 bg-obsidian p-2.5 space-y-1">
+                <span class="block text-slate-400">Bills/Ins. (A$)</span>
+                <input id="ftExpBills" type="number" step="25" min="0" value="400" class="w-full bg-transparent font-semibold text-white focus:outline-none tabular-nums">
+              </label>
+              <label class="rounded-xl border border-white/10 bg-obsidian p-2.5 space-y-1 col-span-2 sm:col-span-2">
+                <span class="block text-slate-400">Lifestyle &amp; Travel (A$)</span>
+                <input id="ftExpLifestyle" type="number" step="50" min="0" value="400" class="w-full bg-transparent font-semibold text-white focus:outline-none tabular-nums">
+              </label>
+            </div>
+          </div>
+
+          <!-- Returns, Superannuation & Tax Toggles -->
+          <div class="rounded-2xl border border-white/10 bg-surface p-5 space-y-4">
+            <h3 class="text-sm font-semibold text-white border-b border-white/10 pb-3">
+              3. Investment, Super (12%) &amp; Tax Rules
+            </h3>
+
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-xs">
+                <label for="ftSliderCashRet" class="text-slate-300">Cash / ETF Return (% p.a.)</label>
+                <span id="ftBadgeCashRet" class="font-bold text-emerald-400 tabular-nums">5.0%</span>
+              </div>
+              <input id="ftSliderCashRet" type="range" min="0" max="12" step="0.5" value="5" class="hub-slider w-full">
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs">
+                  <label for="ftSliderSuperRate" class="text-slate-300">Super SG %</label>
+                  <span id="ftBadgeSuperRate" class="font-bold text-sky-400 tabular-nums">12.0%</span>
+                </div>
+                <input id="ftSliderSuperRate" type="range" min="11.5" max="17" step="0.5" value="12" class="hub-slider w-full">
+              </div>
+
+              <div class="space-y-1">
+                <div class="flex justify-between text-xs">
+                  <label for="ftSliderSuperRet" class="text-slate-300">Super Return %</label>
+                  <span id="ftBadgeSuperRet" class="font-bold text-sky-400 tabular-nums">7.0%</span>
+                </div>
+                <input id="ftSliderSuperRet" type="range" min="0" max="12" step="0.5" value="7" class="hub-slider w-full">
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-white/10 space-y-2.5 text-xs">
+              <label class="flex items-center justify-between cursor-pointer">
+                <span class="text-slate-300">Include 2% ATO Medicare Levy</span>
+                <input id="ftCheckMedicare" type="checkbox" checked="" class="h-4 w-4 rounded accent-emerald-500 cursor-pointer">
+              </label>
+
+              <label class="flex items-center justify-between cursor-pointer">
+                <div>
+                  <span class="text-slate-300 block font-medium">Apply 35% DASP Departure Tax</span>
+                  <span class="text-[11px] text-slate-500">If leaving Australia without PR</span>
+                </div>
+                <input id="ftCheckDasp" type="checkbox" class="h-4 w-4 rounded accent-amber-500 cursor-pointer">
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chart + Year-by-Year Table Column -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="rounded-2xl border border-white/10 bg-surface p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-base font-semibold text-white">
+                  Liquid Cash vs. Superannuation Trajectory
+                </h3>
+                <p class="text-xs text-slate-400">
+                  2026–27 ATO resident tax + optional 2% Medicare levy • Monthly compounding
+                </p>
+              </div>
+              <div class="flex items-center gap-4 text-xs">
+                <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+                  <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>Liquid Cash
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-sky-400 font-medium">
+                  <span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>Super
+                </span>
+              </div>
+            </div>
+
+            <div id="ftChartWrap" class="relative h-72 w-full select-none">
+              <canvas id="ftCanvas" class="block h-full w-full"></canvas>
+              <div id="ftTooltip" class="pointer-events-none absolute top-2.5 right-3 z-10 hidden min-w-[205px] rounded-xl border border-white/15 bg-obsidian/95 px-3 py-2.5 text-xs shadow-2xl tabular-nums"></div>
+            </div>
+          </div>
+
+          <!-- Year-by-Year Schedule -->
+          <div class="rounded-2xl border border-white/10 bg-surface overflow-hidden">
+            <div class="px-5 py-3.5 border-b border-white/10 flex items-center justify-between">
+              <h3 class="text-sm font-semibold text-white">Year-by-Year ATO &amp; Savings Schedule</h3>
+              <span class="text-[11px] text-slate-400">AUD (A$)</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-xs tabular-nums">
+                <thead>
+                  <tr class="border-b border-white/10 bg-obsidian/70 text-[11px] uppercase tracking-wider text-slate-400">
+                    <th class="py-2.5 px-3">Yr</th>
+                    <th class="py-2.5 px-3 text-right">Gross</th>
+                    <th class="py-2.5 px-3 text-right">Tax+Med</th>
+                    <th class="py-2.5 px-3 text-right">Net Pay</th>
+                    <th class="py-2.5 px-3 text-right">Saved/Yr</th>
+                    <th class="py-2.5 px-3 text-right text-emerald-400">Cash</th>
+                    <th class="py-2.5 px-3 text-right text-sky-400">Super</th>
+                    <th class="py-2.5 px-3 text-right text-white">Total</th>
+                  </tr>
+                </thead>
+                <tbody id="ftTableBody" class="divide-y divide-white/5 text-slate-200"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         LOCAL & GITHUB PAGES SETUP GUIDE
+         ====================================================================== -->
+    <section aria-label="Local and GitHub Pages Setup Guide" class="rounded-2xl border border-white/10 bg-surface p-5 sm:p-6 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/10 pb-3">
+        <div>
+          <h2 class="text-base sm:text-lg font-semibold text-white">
+            Run Locally or Publish via GitHub Pages
+          </h2>
+          <p class="text-xs text-slate-400">
+            Everything runs inside this single <code class="text-emerald-300">index.html</code> file with zero backend required.
+          </p>
+        </div>
+        <span class="self-start sm:self-auto rounded-lg border border-white/10 bg-obsidian px-2.5 py-1 text-xs font-medium text-slate-300">
+          Single-File Ready
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+        <div class="rounded-xl border border-white/10 bg-obsidian/70 p-4 space-y-2">
+          <div class="font-semibold text-emerald-400">1. Run Locally on Your Computer</div>
+          <ol class="list-decimal list-inside space-y-1.5 text-slate-300 text-xs leading-relaxed">
+            <li>Click <strong class="text-white">Download index.html</strong> in the top bar.</li>
+            <li>Move <code class="text-slate-200">index.html</code> into a dedicated folder (for example, <code class="text-slate-200">perth-savings-hub</code>).</li>
+            <li>Double-click <code class="text-slate-200">index.html</code> to open it in Chrome, Edge, Firefox, or Safari.</li>
+          </ol>
+        </div>
+
+        <div class="rounded-xl border border-white/10 bg-obsidian/70 p-4 space-y-2">
+          <div class="font-semibold text-sky-400">2. Publish Free on GitHub Pages</div>
+          <ol class="list-decimal list-inside space-y-1.5 text-slate-300 text-xs leading-relaxed">
+            <li>Create a new public repository on GitHub (e.g., <code class="text-slate-200">offshore-savings-hub</code>).</li>
+            <li>Upload the downloaded file named strictly as <code class="text-slate-200">index.html</code> to the repository root.</li>
+            <li>Open <strong class="text-white">Settings → Pages</strong>, set Branch to <code class="text-slate-200">main</code> (<code class="text-slate-200">/ (root)</code>), save, and open your <code class="text-sky-300">https://&lt;user&gt;.github.io/&lt;repo&gt;/</code> link.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ======================================================================
+         State Management
+         ====================================================================== */
+      const state = {
+        activeTab: 'darkSim', // 'darkSim' | 'fullTax'
+
+        // Mode 1: Dark Simulator (Screenshot Style)
+        ds: {
+          years: 5,
+          monthlyNetPay: 9203,
+          netGrowthPct: 6.0,
+          monthlyExpenses: 3333,
+          returnPct: 5.0,
+          hoverIndex: null
+        },
+
+        // Mode 2: Full Tax & Super Calculator (2026-27 ATO)
+        ft: {
+          years: 5,
+          startingGross: 150000,
+          annualRaisePct: 6.0,
+          expenses: {
+            housing: 1500,
+            food: 700,
+            transport: 333,
+            bills: 400,
+            lifestyle: 400
+          },
+          activePreset: 'lean',
+          cashReturnPct: 5.0,
+          superRatePct: 12.0,
+          superReturnPct: 7.0,
+          includeMedicare: true,
+          applyDaspTax: false,
+          goalAmount: 650000,
+          goalIncludesSuper: true,
+          hoverIndex: null
+        }
+      };
+
+      const FT_PRESETS = {
+        lean: { housing: 1500, food: 700, transport: 333, bills: 400, lifestyle: 400 },
+        solo: { housing: 2250, food: 750, transport: 350, bills: 350, lifestyle: 400 },
+        comfort: { housing: 2850, food: 900, transport: 450, bills: 450, lifestyle: 750 }
+      };
+
+      /* ======================================================================
+         Formatting & 2026-27 ATO Tax Calculation
+         ====================================================================== */
+      function fmtAUD(num) {
+        const rounded = Math.round(Number(num) || 0);
+        const sign = rounded < 0 ? '-' : '';
+        return `${sign}A$${Math.abs(rounded).toLocaleString('en-US')}`;
+      }
+
+      function fmtAxis(val) {
+        if (val === 0) return 'A$0';
+        const sign = val < 0 ? '-' : '';
+        const abs = Math.abs(val);
+        if (abs >= 1_000_000) {
+          const m = abs / 1_000_000;
+          return `${sign}A$${Number.isInteger(m) ? m : m.toFixed(1)}M`;
+        }
+        return `${sign}A$${Math.round(abs / 1000)}K`;
+      }
+
+      // 2026-27 Australian Resident Income Tax + Optional 2% Medicare Levy
+      function calcATO2026(gross, includeMedicare) {
+        let tax = 0;
+        if (gross <= 18200) {
+          tax = 0;
+        } else if (gross <= 45000) {
+          tax = (gross - 18200) * 0.15;
+        } else if (gross <= 135000) {
+          tax = 4020 + (gross - 45000) * 0.30;
+        } else if (gross <= 190000) {
+          tax = 31020 + (gross - 135000) * 0.37;
+        } else {
+          tax = 51370 + (gross - 190000) * 0.45;
+        }
+        const medicare = includeMedicare ? gross * 0.02 : 0;
+        return Math.round(tax + medicare);
+      }
+
+      function showBanner(msg) {
+        const banner = document.getElementById('statusBanner');
+        const textEl = document.getElementById('statusBannerText');
+        if (!banner || !textEl) return;
+        textEl.textContent = msg;
+        banner.classList.remove('hidden');
+        clearTimeout(showBanner._timer);
+        showBanner._timer = setTimeout(() => {
+          banner.classList.add('hidden');
+        }, 3200);
+      }
+
+      /* ======================================================================
+         Projection Engines
+         ====================================================================== */
+      function projectDarkSim(cfg) {
+        const points = [{ year: 0, label: '0', cashSaved: 0, investedValue: 0 }];
+        let cashSaved = 0;
+        let investedValue = 0;
+        const rMonthly = cfg.returnPct / 100 / 12;
+
+        for (let y = 1; y <= cfg.years; y++) {
+          const yrNet = cfg.monthlyNetPay * Math.pow(1 + cfg.netGrowthPct / 100, y - 1);
+          const yrSurplus = yrNet - cfg.monthlyExpenses;
+          cashSaved += yrSurplus * 12;
+
+          for (let m = 0; m < 12; m++) {
+            investedValue = investedValue * (1 + rMonthly) + yrSurplus;
+          }
+
+          points.push({
+            year: y,
+            label: String(y),
+            cashSaved,
+            investedValue
+          });
+        }
+
+        const last = points[points.length - 1];
+        return {
+          year1Surplus: cfg.monthlyNetPay - cfg.monthlyExpenses,
+          cumulativeCash: last.cashSaved,
+          investedValue: last.investedValue,
+          points
+        };
+      }
+
+      function projectFullTax(cfg) {
+        const monthlySpend =
+          (Number(cfg.expenses.housing) || 0) +
+          (Number(cfg.expenses.food) || 0) +
+          (Number(cfg.expenses.transport) || 0) +
+          (Number(cfg.expenses.bills) || 0) +
+          (Number(cfg.expenses.lifestyle) || 0);
+
+        const points = [{ year: 0, label: '0', cash: 0, superAmt: 0, total: 0 }];
+        const schedule = [];
+
+        let cashPrincipal = 0;
+        let cashBalance = 0;
+        let superGrossBalance = 0;
+
+        let milestoneMonths = null;
+
+        const rCashMonthly = cfg.cashReturnPct / 100 / 12;
+        const rSuperMonthly = cfg.superReturnPct / 100 / 12;
+        const daspFactor = cfg.applyDaspTax ? 0.65 : 1.0;
+
+        for (let y = 1; y <= cfg.years; y++) {
+          const gross = cfg.startingGross * Math.pow(1 + cfg.annualRaisePct / 100, y - 1);
+          const taxAndMed = calcATO2026(gross, cfg.includeMedicare);
+          const netAnnual = gross - taxAndMed;
+          const annualSpend = monthlySpend * 12;
+          const annualSaved = netAnnual - annualSpend;
+          const annualSuper = gross * (cfg.superRatePct / 100);
+
+          const mCashAdd = annualSaved / 12;
+          const mSuperAdd = annualSuper / 12;
+
+          for (let m = 1; m <= 12; m++) {
+            cashBalance = cashBalance * (1 + rCashMonthly) + mCashAdd;
+            cashPrincipal += mCashAdd;
+            superGrossBalance = superGrossBalance * (1 + rSuperMonthly) + mSuperAdd;
+
+            const netSuperNow = superGrossBalance * daspFactor;
+            const tracked = cfg.goalIncludesSuper ? cashBalance + netSuperNow : cashBalance;
+
+            if (milestoneMonths === null && tracked >= cfg.goalAmount) {
+              milestoneMonths = (y - 1) * 12 + m;
+            }
+          }
+
+          const netSuper = superGrossBalance * daspFactor;
+          const totalWealth = cashBalance + netSuper;
+
+          const row = {
+            year: y,
+            gross: Math.round(gross),
+            taxAndMed: Math.round(taxAndMed),
+            netAnnual: Math.round(netAnnual),
+            annualSaved: Math.round(annualSaved),
+            cash: Math.round(cashBalance),
+            cashPrincipal: Math.round(cashPrincipal),
+            superAmt: Math.round(netSuper),
+            total: Math.round(totalWealth)
+          };
+
+          schedule.push(row);
+          points.push({
+            year: y,
+            label: String(y),
+            cash: row.cash,
+            superAmt: row.superAmt,
+            total: row.total
+          });
+        }
+
+        const firstRow = schedule[0] || { gross: cfg.startingGross, taxAndMed: 0, netAnnual: 0 };
+        const lastRow = schedule[schedule.length - 1] || {
+          cash: 0,
+          cashPrincipal: 0,
+          superAmt: 0,
+          total: 0
+        };
+
+        return {
+          monthlySpend,
+          firstRow,
+          lastRow,
+          schedule,
+          points,
+          milestoneMonths
+        };
+      }
+
+      /* ======================================================================
+         Shared High-DPI Canvas Line/Area Chart Helper
+         ====================================================================== */
+      function niceTickStep(span, desiredTicks) {
+        if (span <= 0) return 50000;
+        const rough = span / desiredTicks;
+        const mag = Math.pow(10, Math.floor(Math.log10(rough)));
+        const norm = rough / mag;
+        let mult = 1;
+        if (norm > 5) mult = 10;
+        else if (norm > 2) mult = 5;
+        else if (norm > 1) mult = 2;
+        return mult * mag;
+      }
+
+      function drawDualSeriesChart(canvas, wrapEl, opts) {
+        if (!canvas || !wrapEl) return null;
+        const rect = wrapEl.getBoundingClientRect();
+        const width = Math.max(260, rect.width);
+        const height = Math.max(210, rect.height);
+        const dpr = window.devicePixelRatio || 1;
+
+        if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) {
+          canvas.width = Math.round(width * dpr);
+          canvas.height = Math.round(height * dpr);
+        }
+
+        const c = canvas.getContext('2d');
+        c.save();
+        c.scale(dpr, dpr);
+        c.clearRect(0, 0, width, height);
+
+        const pts = opts.points;
+        let maxV = 0;
+        let minV = 0;
+        for (const p of pts) {
+          maxV = Math.max(maxV, p[opts.keyA], p[opts.keyB]);
+          minV = Math.min(minV, p[opts.keyA], p[opts.keyB]);
+        }
+
+        const yMin = minV < 0 ? Math.floor(minV / 25000) * 25000 : 0;
+        const step = niceTickStep(Math.max(50000, maxV - yMin), 5);
+        const yMax = Math.max(step * 4, Math.ceil(maxV / step) * step);
+
+        const padLeft = width < 420 ? 52 : 62;
+        const padRight = 14;
+        const padTop = 12;
+        const padBottom = 40;
+        const plotW = Math.max(40, width - padLeft - padRight);
+        const plotH = Math.max(40, height - padTop - padBottom);
+
+        const xAt = (idx) => (pts.length <= 1 ? padLeft : padLeft + (idx / (pts.length - 1)) * plotW);
+        const yAt = (val) => padTop + plotH - ((val - yMin) / (yMax - yMin || 1)) * plotH;
+
+        // Horizontal grid & Y labels
+        c.font = '500 11px Inter, sans-serif';
+        c.textAlign = 'right';
+        c.textBaseline = 'middle';
+        const stepsCount = Math.round((yMax - yMin) / step);
+        for (let i = 0; i <= stepsCount; i++) {
+          const v = yMin + i * step;
+          const y = yAt(v);
+          c.strokeStyle = v === 0 ? 'rgba(255,255,255,0.14)' : 'rgba(255,255,255,0.07)';
+          c.lineWidth = 1;
+          c.beginPath();
+          c.moveTo(padLeft, y);
+          c.lineTo(padLeft + plotW, y);
+          c.stroke();
+
+          c.fillStyle = '#8e97a6';
+          c.fillText(fmtAxis(v), padLeft - 8, y);
+        }
+
+        // X axis labels
+        c.textAlign = 'center';
+        c.textBaseline = 'top';
+        c.fillStyle = '#8e97a6';
+        const maxLabels = width < 420 ? 6 : 9;
+        const stride = Math.max(1, Math.ceil((pts.length - 1) / maxLabels));
+        pts.forEach((p, i) => {
+          if (i % stride === 0 || i === pts.length - 1) {
+            c.fillText(p.label, xAt(i), padTop + plotH + 9);
+          }
+        });
+
+        c.fillStyle = '#e2e8f0';
+        c.font = '500 12px Inter, sans-serif';
+        c.fillText(opts.xTitle, padLeft + plotW / 2, height - 14);
+
+        const baseY = yAt(Math.max(0, yMin));
+
+        function drawAreaAndLine(key, strokeColor, fillTop, fillBottom) {
+          if (pts.length > 1) {
+            c.beginPath();
+            pts.forEach((p, i) => {
+              const x = xAt(i);
+              const y = yAt(p[key]);
+              if (i === 0) c.moveTo(x, y);
+              else c.lineTo(x, y);
+            });
+            c.lineTo(xAt(pts.length - 1), baseY);
+            c.lineTo(xAt(0), baseY);
+            c.closePath();
+
+            const grad = c.createLinearGradient(0, padTop, 0, baseY);
+            grad.addColorStop(0, fillTop);
+            grad.addColorStop(1, fillBottom);
+            c.fillStyle = grad;
+            c.fill();
+          }
+
+          c.beginPath();
+          pts.forEach((p, i) => {
+            const x = xAt(i);
+            const y = yAt(p[key]);
+            if (i === 0) c.moveTo(x, y);
+            else c.lineTo(x, y);
+          });
+          c.strokeStyle = strokeColor;
+          c.lineWidth = 2.5;
+          c.lineJoin = 'round';
+          c.lineCap = 'round';
+          c.stroke();
+        }
+
+        drawAreaAndLine(opts.keyA, opts.colorA, opts.fillA, 'rgba(13,15,18,0.01)');
+        drawAreaAndLine(opts.keyB, opts.colorB, opts.fillB, 'rgba(13,15,18,0.01)');
+
+        // Hover marker
+        if (opts.hoverIndex !== null && opts.hoverIndex >= 0 && opts.hoverIndex < pts.length) {
+          const p = pts[opts.hoverIndex];
+          const hx = xAt(opts.hoverIndex);
+
+          c.save();
+          c.setLineDash([4, 4]);
+          c.strokeStyle = 'rgba(255,255,255,0.25)';
+          c.lineWidth = 1;
+          c.beginPath();
+          c.moveTo(hx, padTop);
+          c.lineTo(hx, padTop + plotH);
+          c.stroke();
+          c.restore();
+
+          [
+            { y: yAt(p[opts.keyA]), color: opts.colorA },
+            { y: yAt(p[opts.keyB]), color: opts.colorB }
+          ].forEach((dot) => {
+            c.beginPath();
+            c.arc(hx, dot.y, 4.8, 0, Math.PI * 2);
+            c.fillStyle = dot.color;
+            c.fill();
+            c.lineWidth = 2;
+            c.strokeStyle = '#0d0f12';
+            c.stroke();
+          });
+        }
+
+        c.restore();
+        return { pts, padLeft, plotW };
+      }
+
+      /* ======================================================================
+         Slider Visual Fill & Tab Switching
+         ====================================================================== */
+      function paintSlider(slider, activeHex) {
+        if (!slider) return;
+        const min = parseFloat(slider.min);
+        const max = parseFloat(slider.max);
+        const val = Math.min(max, Math.max(min, parseFloat(slider.value) || min));
+        const pct = max > min ? ((val - min) / (max - min)) * 100 : 0;
+        slider.style.background = `linear-gradient(to right, ${activeHex} 0%, ${activeHex} ${pct}%, #252a34 ${pct}%, #252a34 100%)`;
+      }
+
+      function switchTab(tabName) {
+        state.activeTab = tabName;
+        const isDark = tabName === 'darkSim';
+
+        const tabDark = document.getElementById('tabDarkSim');
+        const tabFull = document.getElementById('tabFullTax');
+        const viewDark = document.getElementById('viewDarkSim');
+        const viewFull = document.getElementById('viewFullTax');
+
+        tabDark.setAttribute('aria-selected', String(isDark));
+        tabFull.setAttribute('aria-selected', String(!isDark));
+
+        tabDark.className = isDark
+          ? 'flex-1 sm:flex-initial rounded-lg px-3 py-2 text-xs sm:text-sm font-semibold transition-all bg-surfaceElev text-white shadow-sm cursor-pointer'
+          : 'flex-1 sm:flex-initial rounded-lg px-3 py-2 text-xs sm:text-sm font-medium text-slate-400 hover:text-white transition-all cursor-pointer';
+
+        tabFull.className = !isDark
+          ? 'flex-1 sm:flex-initial rounded-lg px-3 py-2 text-xs sm:text-sm font-semibold transition-all bg-surfaceElev text-white shadow-sm cursor-pointer'
+          : 'flex-1 sm:flex-initial rounded-lg px-3 py-2 text-xs sm:text-sm font-medium text-slate-400 hover:text-white transition-all cursor-pointer';
+
+        viewDark.classList.toggle('hidden', !isDark);
+        viewFull.classList.toggle('hidden', isDark);
+
+        renderActiveView();
+      }
+
+      /* ======================================================================
+         Render Mode 1: Dark Simulator
+         ====================================================================== */
+      let dsGeom = null;
+      let dsProj = null;
+
+      function renderDarkSim() {
+        const cfg = state.ds;
+        document.getElementById('dsSliderYears').value = String(cfg.years);
+        document.getElementById('dsSliderNetPay').value = String(cfg.monthlyNetPay);
+        document.getElementById('dsSliderGrowth').value = String(cfg.netGrowthPct);
+        document.getElementById('dsSliderExpenses').value = String(cfg.monthlyExpenses);
+        document.getElementById('dsSliderReturn').value = String(cfg.returnPct);
+
+        document.getElementById('dsBadgeYears').textContent = `${cfg.years} ${cfg.years === 1 ? 'yr' : 'yrs'}`;
+        document.getElementById('dsBadgeNetPay').textContent = fmtAUD(cfg.monthlyNetPay);
+        document.getElementById('dsBadgeGrowth').textContent = `${cfg.netGrowthPct.toFixed(1)}%`;
+        document.getElementById('dsBadgeExpenses').textContent = fmtAUD(cfg.monthlyExpenses);
+        document.getElementById('dsBadgeReturn').textContent = `${cfg.returnPct.toFixed(1)}%`;
+
+        paintSlider(document.getElementById('dsSliderYears'), '#7ab8ff');
+        paintSlider(document.getElementById('dsSliderNetPay'), '#7ab8ff');
+        paintSlider(document.getElementById('dsSliderGrowth'), '#7ab8ff');
+        paintSlider(document.getElementById('dsSliderExpenses'), '#7ab8ff');
+        paintSlider(document.getElementById('dsSliderReturn'), '#7ab8ff');
+
+        document.querySelectorAll('.ds-preset').forEach((btn) => {
+          const active = Number(btn.dataset.dsYears) === cfg.years;
+          btn.className = active
+            ? 'ds-preset rounded-lg px-2.5 py-1 text-xs font-semibold bg-surfaceElev text-white cursor-pointer'
+            : 'ds-preset rounded-lg px-2.5 py-1 text-xs font-semibold text-slate-400 hover:text-white cursor-pointer';
+        });
+
+        dsProj = projectDarkSim(cfg);
+        document.getElementById('dsKpiSurplus').textContent = fmtAUD(dsProj.year1Surplus);
+        document.getElementById('dsKpiCash').textContent = fmtAUD(dsProj.cumulativeCash);
+        document.getElementById('dsKpiInvested').textContent = fmtAUD(dsProj.investedValue);
+
+        dsGeom = drawDualSeriesChart(
+          document.getElementById('dsCanvas'),
+          document.getElementById('dsChartWrap'),
+          {
+            points: dsProj.points,
+            keyA: 'investedValue',
+            keyB: 'cashSaved',
+            colorA: '#7ab8ff',
+            colorB: '#22c55e',
+            fillA: 'rgba(122, 184, 255, 0.25)',
+            fillB: 'rgba(34, 197, 94, 0.14)',
+            xTitle: 'Years in Perth',
+            hoverIndex: cfg.hoverIndex
+          }
+        );
+
+        const tip = document.getElementById('dsTooltip');
+        if (cfg.hoverIndex !== null && dsProj.points[cfg.hoverIndex]) {
+          const pt = dsProj.points[cfg.hoverIndex];
+          tip.innerHTML = `
+            <div class="font-bold text-white mb-1.5">${pt.year === 0 ? 'Start (Year 0)' : `Year ${pt.year} in Perth`}</div>
+            <div class="flex items-center justify-between gap-3 py-0.5">
+              <span class="text-slate-300">Invested Value</span>
+              <span class="font-semibold text-[#7ab8ff]">${fmtAUD(pt.investedValue)}</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 py-0.5">
+              <span class="text-slate-300">Cash (0% Return)</span>
+              <span class="font-semibold text-[#22c55e]">${fmtAUD(pt.cashSaved)}</span>
+            </div>
+          `;
+          tip.classList.remove('hidden');
+        } else {
+          tip.classList.add('hidden');
+        }
+      }
+
+      /* ======================================================================
+         Render Mode 2: Full Tax & Super Calculator
+         ====================================================================== */
+      let ftGeom = null;
+      let ftProj = null;
+
+      function renderFullTax() {
+        const cfg = state.ft;
+        ftProj = projectFullTax(cfg);
+
+        document.querySelectorAll('[data-ft-year-label]').forEach((el) => {
+          el.textContent = String(cfg.years);
+        });
+
+        document.getElementById('ftSliderYears').value = String(cfg.years);
+        document.getElementById('ftBadgeYears').textContent = `${cfg.years} ${cfg.years === 1 ? 'yr' : 'yrs'}`;
+        paintSlider(document.getElementById('ftSliderYears'), '#10b981');
+
+        document.getElementById('ftSliderGross').value = String(Math.min(250000, Math.max(145000, cfg.startingGross)));
+        document.getElementById('ftInputGross').value = String(cfg.startingGross);
+        paintSlider(document.getElementById('ftSliderGross'), '#10b981');
+
+        const visaTag = document.getElementById('ftVisaStreamTag');
+        if (cfg.startingGross >= 146576) {
+          visaTag.textContent = '482 Specialist Eligible';
+          visaTag.className = 'rounded-md bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-300';
+        } else {
+          visaTag.textContent = '482 Core Stream';
+          visaTag.className = 'rounded-md bg-amber-500/15 px-2 py-0.5 text-[11px] font-semibold text-amber-300';
+        }
+
+        document.getElementById('ftSliderRaise').value = String(cfg.annualRaisePct);
+        document.getElementById('ftBadgeRaise').textContent = `${cfg.annualRaisePct.toFixed(1)}%`;
+        paintSlider(document.getElementById('ftSliderRaise'), '#10b981');
+
+        // Expenses inputs & presets
+        document.getElementById('ftExpHousing').value = String(cfg.expenses.housing);
+        document.getElementById('ftExpFood').value = String(cfg.expenses.food);
+        document.getElementById('ftExpTransport').value = String(cfg.expenses.transport);
+        document.getElementById('ftExpBills').value = String(cfg.expenses.bills);
+        document.getElementById('ftExpLifestyle').value = String(cfg.expenses.lifestyle);
+        document.getElementById('ftMonthlySpendTotal').textContent = `${fmtAUD(ftProj.monthlySpend)}/mo`;
+
+        document.querySelectorAll('.ft-preset').forEach((btn) => {
+          const active = btn.dataset.ftPreset === cfg.activePreset;
+          btn.className = active
+            ? 'ft-preset rounded-xl border border-amber-500/50 bg-amber-500/15 p-2 text-left cursor-pointer'
+            : 'ft-preset rounded-xl border border-white/10 bg-obsidian p-2 text-left hover:border-white/25 cursor-pointer';
+        });
+
+        // Returns & toggles
+        document.getElementById('ftSliderCashRet').value = String(cfg.cashReturnPct);
+        document.getElementById('ftBadgeCashRet').textContent = `${cfg.cashReturnPct.toFixed(1)}%`;
+        paintSlider(document.getElementById('ftSliderCashRet'), '#10b981');
+
+        document.getElementById('ftSliderSuperRate').value = String(cfg.superRatePct);
+        document.getElementById('ftBadgeSuperRate').textContent = `${cfg.superRatePct.toFixed(1)}%`;
+        paintSlider(document.getElementById('ftSliderSuperRate'), '#38bdf8');
+
+        document.getElementById('ftSliderSuperRet').value = String(cfg.superReturnPct);
+        document.getElementById('ftBadgeSuperRet').textContent = `${cfg.superReturnPct.toFixed(1)}%`;
+        paintSlider(document.getElementById('ftSliderSuperRet'), '#38bdf8');
+
+        document.getElementById('ftCheckMedicare').checked = cfg.includeMedicare;
+        document.getElementById('ftCheckDasp').checked = cfg.applyDaspTax;
+
+        // KPIs
+        const last = ftProj.lastRow;
+        const gains = Math.max(0, last.cash - last.cashPrincipal);
+        document.getElementById('ftKpiCash').textContent = fmtAUD(last.cash);
+        document.getElementById('ftKpiCashSub').textContent = `Principal: ${fmtAUD(last.cashPrincipal)} • Gains: +${fmtAUD(gains)}`;
+
+        document.getElementById('ftKpiSuper').textContent = fmtAUD(last.superAmt);
+        document.getElementById('ftKpiSuperSub').textContent = cfg.applyDaspTax
+          ? `After 35% DASP tax (${cfg.superRatePct.toFixed(1)}% SG)`
+          : `${cfg.superRatePct.toFixed(1)}% SG @ ${cfg.superReturnPct.toFixed(1)}% p.a.`;
+
+        document.getElementById('ftKpiTotal').textContent = fmtAUD(last.total);
+
+        document.getElementById('ftKpiYear1Net').textContent = fmtAUD(ftProj.firstRow.netAnnual);
+        document.getElementById('ftKpiYear1TaxSub').textContent = `Tax + ${cfg.includeMedicare ? '2% Med.' : 'No Med.'}: -${fmtAUD(ftProj.firstRow.taxAndMed)}`;
+
+        // Goal milestone
+        document.getElementById('ftGoalDisplay').textContent = fmtAUD(cfg.goalAmount);
+        document.getElementById('ftGoalInput').value = String(cfg.goalAmount);
+        const goalBtn = document.getElementById('ftToggleGoalMode');
+        const goalBadge = document.getElementById('ftGoalBadge');
+        if (cfg.goalIncludesSuper) {
+          goalBtn.textContent = 'Include Super: ON';
+          goalBadge.textContent = cfg.applyDaspTax ? 'Tracking Cash + Post-DASP Super' : 'Tracking Cash + Super';
+        } else {
+          goalBtn.textContent = 'Include Super: OFF (Cash Only)';
+          goalBadge.textContent = 'Tracking Liquid Cash Only';
+        }
+
+        const goalStatus = document.getElementById('ftGoalStatusText');
+        if (ftProj.milestoneMonths !== null) {
+          const mYr = Math.ceil(ftProj.milestoneMonths / 12);
+          const mMo = ((ftProj.milestoneMonths - 1) % 12) + 1;
+          goalStatus.innerHTML = `Target reached in <strong class="text-emerald-400">Year ${mYr}, Month ${mMo}</strong> (${ftProj.milestoneMonths} months total).`;
+        } else {
+          const currentTracked = cfg.goalIncludesSuper ? last.total : last.cash;
+          const pct = Math.min(999, Math.round((currentTracked / Math.max(1, cfg.goalAmount)) * 100));
+          goalStatus.innerHTML = `Reaches <strong class="text-amber-300">${fmtAUD(currentTracked)}</strong> (${pct}% of goal) over ${cfg.years} ${cfg.years === 1 ? 'year' : 'years'}.`;
+        }
+
+        // Chart
+        ftGeom = drawDualSeriesChart(
+          document.getElementById('ftCanvas'),
+          document.getElementById('ftChartWrap'),
+          {
+            points: ftProj.points,
+            keyA: 'cash',
+            keyB: 'superAmt',
+            colorA: '#10b981',
+            colorB: '#38bdf8',
+            fillA: 'rgba(16, 185, 129, 0.22)',
+            fillB: 'rgba(56, 189, 248, 0.18)',
+            xTitle: 'Years in Australia',
+            hoverIndex: cfg.hoverIndex
+          }
+        );
+
+        const ftTip = document.getElementById('ftTooltip');
+        if (cfg.hoverIndex !== null && ftProj.points[cfg.hoverIndex]) {
+          const pt = ftProj.points[cfg.hoverIndex];
+          ftTip.innerHTML = `
+            <div class="font-bold text-white mb-1.5">${pt.year === 0 ? 'Start (Year 0)' : `Year ${pt.year}`}</div>
+            <div class="flex items-center justify-between gap-3 py-0.5">
+              <span class="text-slate-300">Liquid Cash</span>
+              <span class="font-semibold text-emerald-400">${fmtAUD(pt.cash)}</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 py-0.5">
+              <span class="text-slate-300">Superannuation</span>
+              <span class="font-semibold text-sky-400">${fmtAUD(pt.superAmt)}</span>
+            </div>
+            <div class="flex items-center justify-between gap-3 pt-1 mt-1 border-t border-white/10">
+              <span class="text-slate-200 font-medium">Total Wealth</span>
+              <span class="font-bold text-white">${fmtAUD(pt.total)}</span>
+            </div>
+          `;
+          ftTip.classList.remove('hidden');
+        } else {
+          ftTip.classList.add('hidden');
+        }
+
+        // Table rows
+        const tbody = document.getElementById('ftTableBody');
+        tbody.innerHTML = ftProj.schedule
+          .map(
+            (r) => `
+          <tr class="hover:bg-white/[0.03]">
+            <td class="py-2.5 px-3 font-semibold text-white">Yr ${r.year}</td>
+            <td class="py-2.5 px-3 text-right">${fmtAUD(r.gross)}</td>
+            <td class="py-2.5 px-3 text-right text-rose-400">-${fmtAUD(r.taxAndMed)}</td>
+            <td class="py-2.5 px-3 text-right font-medium">${fmtAUD(r.netAnnual)}</td>
+            <td class="py-2.5 px-3 text-right ${r.annualSaved >= 0 ? 'text-emerald-300' : 'text-rose-400'}">${fmtAUD(r.annualSaved)}</td>
+            <td class="py-2.5 px-3 text-right font-semibold text-emerald-400">${fmtAUD(r.cash)}</td>
+            <td class="py-2.5 px-3 text-right font-medium text-sky-400">${fmtAUD(r.superAmt)}</td>
+            <td class="py-2.5 px-3 text-right font-bold text-white">${fmtAUD(r.total)}</td>
+          </tr>
+        `
+          )
+          .join('');
+      }
+
+      function renderActiveView() {
+        if (state.activeTab === 'darkSim') {
+          renderDarkSim();
+        } else {
+          renderFullTax();
+        }
+      }
+
+      /* ======================================================================
+         Event Wiring & Download index.html Handler
+         ====================================================================== */
+      function attachHover(canvas, getGeom, onIndexChange) {
+        function updatePos(clientX) {
+          const g = getGeom();
+          if (!g || !g.pts || !g.pts.length) return;
+          const r = canvas.getBoundingClientRect();
+          const x = clientX - r.left;
+          if (x < g.padLeft - 12 || x > g.padLeft + g.plotW + 12) {
+            onIndexChange(null);
+          } else {
+            const clamped = Math.max(g.padLeft, Math.min(g.padLeft + g.plotW, x));
+            const idx = Math.round(((clamped - g.padLeft) / (g.plotW || 1)) * (g.pts.length - 1));
+            onIndexChange(Math.max(0, Math.min(g.pts.length - 1, idx)));
+          }
+        }
+
+        canvas.addEventListener('mousemove', (e) => updatePos(e.clientX));
+        canvas.addEventListener('mouseleave', () => onIndexChange(null));
+        canvas.addEventListener('touchstart', (e) => {
+          if (e.touches && e.touches[0]) updatePos(e.touches[0].clientX);
+        }, { passive: true });
+        canvas.addEventListener('touchmove', (e) => {
+          if (e.touches && e.touches[0]) updatePos(e.touches[0].clientX);
+        }, { passive: true });
+      }
+
+      // Tabs
+      document.getElementById('tabDarkSim').addEventListener('click', () => switchTab('darkSim'));
+      document.getElementById('tabFullTax').addEventListener('click', () => switchTab('fullTax'));
+
+      // Dark Simulator controls
+      document.getElementById('dsSliderYears').addEventListener('input', (e) => {
+        state.ds.years = parseInt(e.target.value, 10);
+        state.ds.hoverIndex = null;
+        renderDarkSim();
+      });
+      document.getElementById('dsSliderNetPay').addEventListener('input', (e) => {
+        state.ds.monthlyNetPay = parseFloat(e.target.value);
+        renderDarkSim();
+      });
+      document.getElementById('dsSliderGrowth').addEventListener('input', (e) => {
+        state.ds.netGrowthPct = parseFloat(e.target.value);
+        renderDarkSim();
+      });
+      document.getElementById('dsSliderExpenses').addEventListener('input', (e) => {
+        state.ds.monthlyExpenses = parseFloat(e.target.value);
+        renderDarkSim();
+      });
+      document.getElementById('dsSliderReturn').addEventListener('input', (e) => {
+        state.ds.returnPct = parseFloat(e.target.value);
+        renderDarkSim();
+      });
+      document.querySelectorAll('.ds-preset').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.ds.years = Number(btn.dataset.dsYears);
+          state.ds.hoverIndex = null;
+          renderDarkSim();
+        });
+      });
+
+      attachHover(document.getElementById('dsCanvas'), () => dsGeom, (idx) => {
+        if (state.ds.hoverIndex !== idx) {
+          state.ds.hoverIndex = idx;
+          renderDarkSim();
+        }
+      });
+
+      // Full Tax & Super controls
+      document.getElementById('ftSliderYears').addEventListener('input', (e) => {
+        state.ft.years = parseInt(e.target.value, 10);
+        state.ft.hoverIndex = null;
+        renderFullTax();
+      });
+      document.getElementById('ftSliderGross').addEventListener('input', (e) => {
+        state.ft.startingGross = parseFloat(e.target.value);
+        renderFullTax();
+      });
+      document.getElementById('ftInputGross').addEventListener('input', (e) => {
+        state.ft.startingGross = Math.max(0, parseFloat(e.target.value) || 0);
+        renderFullTax();
+      });
+      document.getElementById('ftSliderRaise').addEventListener('input', (e) => {
+        state.ft.annualRaisePct = parseFloat(e.target.value);
+        renderFullTax();
+      });
+
+      document.querySelectorAll('.ft-preset').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pKey = btn.dataset.ftPreset;
+          if (FT_PRESETS[pKey]) {
+            state.ft.expenses = { ...FT_PRESETS[pKey] };
+            state.ft.activePreset = pKey;
+            renderFullTax();
+          }
+        });
+      });
+
+      [
+        ['ftExpHousing', 'housing'],
+        ['ftExpFood', 'food'],
+        ['ftExpTransport', 'transport'],
+        ['ftExpBills', 'bills'],
+        ['ftExpLifestyle', 'lifestyle']
+      ].forEach(([id, key]) => {
+        document.getElementById(id).addEventListener('input', (e) => {
+          state.ft.expenses[key] = Math.max(0, parseFloat(e.target.value) || 0);
+          state.ft.activePreset = 'custom';
+          renderFullTax();
+        });
+      });
+
+      document.getElementById('ftSliderCashRet').addEventListener('input', (e) => {
+        state.ft.cashReturnPct = parseFloat(e.target.value);
+        renderFullTax();
+      });
+      document.getElementById('ftSliderSuperRate').addEventListener('input', (e) => {
+        state.ft.superRatePct = parseFloat(e.target.value);
+        renderFullTax();
+      });
+      document.getElementById('ftSliderSuperRet').addEventListener('input', (e) => {
+        state.ft.superReturnPct = parseFloat(e.target.value);
+        renderFullTax();
+      });
+      document.getElementById('ftCheckMedicare').addEventListener('change', (e) => {
+        state.ft.includeMedicare = e.target.checked;
+        renderFullTax();
+      });
+      document.getElementById('ftCheckDasp').addEventListener('change', (e) => {
+        state.ft.applyDaspTax = e.target.checked;
+        renderFullTax();
+      });
+      document.getElementById('ftGoalInput').addEventListener('input', (e) => {
+        state.ft.goalAmount = Math.max(1000, parseFloat(e.target.value) || 0);
+        renderFullTax();
+      });
+      document.getElementById('ftToggleGoalMode').addEventListener('click', () => {
+        state.ft.goalIncludesSuper = !state.ft.goalIncludesSuper;
+        renderFullTax();
+      });
+
+      attachHover(document.getElementById('ftCanvas'), () => ftGeom, (idx) => {
+        if (state.ft.hoverIndex !== idx) {
+          state.ft.hoverIndex = idx;
+          renderFullTax();
+        }
+      });
+
+      // Download index.html button
+      document.getElementById('btnDownloadHtml').addEventListener('click', () => {
+        try {
+          const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+          const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'index.html';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showBanner('Downloaded index.html — ready to open locally or upload to GitHub Pages.');
+        } catch (err) {
+          showBanner('Could not trigger automatic download in this frame. Use the code editor to save index.html.');
+        }
+      });
+
+      window.addEventListener('resize', () => {
+        renderActiveView();
+      });
+
+      // Initial render
+      renderDarkSim();
+    })();
+  </script>
+
+</body></html>
